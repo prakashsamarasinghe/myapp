@@ -51,7 +51,7 @@
             <!-- STATUS -->
             <td>
                 @if($row->status == 'active')
-                    <span class="badge bg-success">Active</span>
+                    <span class="badge bg-info">Active</span>
                 @else
                     <span class="badge bg-danger">Inactive</span>
                 @endif
